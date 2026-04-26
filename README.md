@@ -20,9 +20,9 @@ Data yang digunakan masih bersifat sementara (in-memory) dan tidak disimpan ke d
 
 Berikut merupakan hasil output dari project yang telah dijalankan:
 
+<img width="627" height="988" alt="Screenshot 2026-04-26 183739" src="https://github.com/user-attachments/assets/712bc691-853a-4e30-9bbc-3fc5774f115d" />
 <img width="627" height="988" alt="Screenshot 2026-04-26 184138" src="https://github.com/user-attachments/assets/450ca97a-5815-4e62-83ae-7bb121d03143" />
 <img width="627" height="988" alt="Screenshot 2026-04-26 184134" src="https://github.com/user-attachments/assets/7a28a494-1d84-4533-b5e8-3e9f857b2e00" />
-<img width="627" height="988" alt="Screenshot 2026-04-26 183739" src="https://github.com/user-attachments/assets/712bc691-853a-4e30-9bbc-3fc5774f115d" />
 
 
 Keterangan:
